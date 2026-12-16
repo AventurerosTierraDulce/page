@@ -1,0 +1,18 @@
+# Configuración Netlify — Aventureros Tierra Dulce
+# Sitio 100% estático: sin formularios, sin funciones, sin base de datos.
+
+[build]
+  publish = "."
+
+# Redirección a HTTPS (Netlify ya fuerza TLS, esto refuerza el redirect)
+[[redirects]]
+  from = "http://aventurerostierradulce.netlify.app/*"
+  to = "https://aventurerostierradulce.netlify.app/:splat"
+  status = 301
+  force = true
+
+# Todo lo demás sirve index.html (SPA mínima: una sola página)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

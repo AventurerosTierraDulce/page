@@ -1,0 +1,6 @@
+# Aventureros Tierra Dulce — sitio del club
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://aventurerostierradulce.netlify.app/sitemap.xml
